@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Tracking Lookup — Demo</title>
+<link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <img src="images/logo.svg" alt="logo" />
+      <div><div class="title">Tracking Lookup</div><div class="small">Demo lookup tool</div></div>
+    </header>
+    <nav class="nav toplinks" style="margin-top:12px;">
+      <a class="brandlink" href="index.html">Home</a>
+      <a class="brandlink" href="request.html">Submit Request</a>
+      <a class="brandlink" href="tracking.html">Tracking Lookup</a>
+      <a class="brandlink" href="contact.html">Contact</a>
+    </nav>
+    <main style="margin-top:18px">
+      <div class="card">
+        <h2 style="margin-top:0">Tracking Lookup (Demo)</h2>
+        <p class="muted">Enter a tracking ID and service number to simulate a status lookup.</p>
+        <form id="trackForm">
+          <div class="form-row"><label for="trackingId">Tracking ID</label><input id="trackingId" name="trackingId" type="text" placeholder="EL-ABC123" /></div>
+          <div class="form-row"><label for="serviceNumber">Service number</label><input id="serviceNumber" name="serviceNumber" type="text" placeholder="123456" /></div>
+          <div style="margin-top:12px"><button class="btn" type="submit">Lookup</button></div>
+        </form>
+        <div id="trackResult" style="margin-top:12px"></div>
+      </div>
+      <aside style="margin-top:18px" class="card">
+        <h3 style="margin-top:0">Sample IDs</h3>
+        <ul class="small">
+          <li><strong>EL-APPROVED-01</strong> → shows APPROVED</li>
+          <li><strong>EL-REJ-01</strong> → shows REJECTED</li>
+          <li><strong>EL-XXXX</strong> → shows PENDING</li>
+        </ul>
+      </aside>
+    </main>
+    <footer class="footer">© U.S. Military Emergency Leave Department — Demo</footer>
+  </div>
+  <script src="js/app.js"></script>
+</body>
+</html>

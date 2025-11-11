@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Submit Emergency Leave Request — Demo</title>
+<link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <img src="images/logo.svg" alt="logo" />
+      <div><div class="title">Emergency Leave Request</div><div class="small">Demo — no data is stored</div></div>
+    </header>
+    <nav class="nav toplinks" style="margin-top:12px;">
+      <a class="brandlink" href="index.html">Home</a>
+      <a class="brandlink" href="request.html">Submit Request</a>
+      <a class="brandlink" href="tracking.html">Tracking Lookup</a>
+      <a class="brandlink" href="contact.html">Contact</a>
+    </nav>
+
+    <main style="margin-top:18px">
+      <div class="card">
+        <h2 style="margin-top:0">Submit Emergency Leave Request (Demo)</h2>
+        <p class="muted">Fill the form below. This is a static demo — submission is simulated locally in your browser.</p>
+        <form id="requestForm" novalidate>
+          <div class="form-row"><label for="fullName">Full name *</label><input id="fullName" name="fullName" type="text" required /></div>
+          <div class="form-row"><label for="serviceNumber">Service number / Military ID *</label><input id="serviceNumber" name="serviceNumber" type="text" required /></div>
+          <div class="form-row"><label for="rank">Rank / Grade</label><input id="rank" name="rank" type="text" /></div>
+          <div class="form-row"><label for="unit">Unit / Duty Station</label><input id="unit" name="unit" type="text" /></div>
+          <div class="form-row"><label for="phone">Contact phone *</label><input id="phone" name="phone" type="text" placeholder="+1 555-555-5555" required /></div>
+          <div class="form-row"><label for="email">Email *</label><input id="email" name="email" type="email" required value="captainfredtylerus.army02@gmail.com" /></div>
+          <div class="form-row"><label for="emType">Emergency type *</label>
+            <select id="emType" name="emType" required>
+              <option value="">Select...</option>
+              <option value="family_medical">Family medical</option>
+              <option value="death">Death in family</option>
+              <option value="personal_injury">Personal injury</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+          <div class="form-row"><label for="desc">Describe the emergency *</label><textarea id="desc" name="desc" required></textarea></div>
+          <div class="form-row"><label for="startDate">Requested start date *</label><input id="startDate" name="startDate" type="date" required /></div>
+          <div class="form-row"><label for="endDate">Estimated return date *</label><input id="endDate" name="endDate" type="date" required /></div>
+          <div class="form-row"><label for="files">Supporting documents (demo only)</label><input id="files" name="files" type="file" accept=".pdf,image/*" multiple /></div>
+          <div style="margin-top:12px"><button class="btn" type="submit">Simulate Submit</button></div>
+        </form>
+      </div>
+
+      <div id="confirmation" style="margin-top:18px"></div>
+
+    </main>
+
+    <footer class="footer">© U.S. Military Emergency Leave Department — Demo</footer>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
